@@ -4,7 +4,7 @@ Projeto prático de Quality Assurance desenvolvido para demonstrar conhecimentos
 
 **Área:** Quality Assurance / Testes de Software  
 **Tipo de projeto:** Portfólio prático  
-**Status:** Em desenvolvimento
+**Status:** Projeto documentado
 
 ---
 
@@ -14,7 +14,7 @@ O **Resolva** é uma aplicação web voltada ao suporte técnico, com uma interf
 
 Este portfólio documenta o trabalho de Quality Assurance realizado sobre a aplicação, incluindo análise de funcionalidades, elaboração de cenários de teste, execução manual, identificação de defeitos, acompanhamento de correções e validação de regressão.
 
-O objetivo é apresentar não apenas os resultados, mas também o processo utilizado para investigar problemas e verificar a qualidade do software.
+O objetivo é apresentar não apenas os resultados, mas também o processo utilizado para investigar problemas e verificar a qualidade do software. O projeto reúne 48 casos de teste documentados, 45 executados manualmente, 9 defeitos registrados e 62 testes automatizados.
 
 ## 2. Objetivos de QA
 
@@ -77,11 +77,11 @@ Foram executados cinco casos para verificar o comportamento visual da tela de lo
 
 Durante a validação, foram identificados problemas de layout que motivaram ajustes e novos testes.
 
-### 4.3. Abertura de chamados — Escopo pendente
+### 4.3. Abertura de chamados
 
 Também foram documentados cinco casos relacionados à abertura de chamados, contemplando dados obrigatórios, categorias e autenticação.
 
-Esses casos ainda não possuem execução registrada e não fazem parte dos resultados de aprovação apresentados neste README.
+Esses casos fazem parte dos 48 casos documentados do projeto, dos quais 45 foram executados manualmente.
 
 ## 5. Estratégia de testes
 
@@ -102,7 +102,7 @@ As execuções com falha foram preservadas no histórico, permitindo demonstrar 
 
 ## 6. Defeitos identificados
 
-Durante os testes, foram registrados problemas de validação e comportamento da interface.
+Durante os testes, foram registrados 9 defeitos de validação e comportamento da interface. A tabela abaixo detalha 4 deles:
 
 | Issue | Defeito | Situação |
 |---|---|---|
@@ -123,7 +123,7 @@ Esse processo permitiu preservar evidências da falha original e do reteste bem-
 
 ## 7. Resultados das execuções
 
-Os relatórios do Zephyr Essential apresentam dois recortes: o histórico completo das execuções e o resultado mais recente de cada caso executado.
+No total, o projeto reúne 48 casos de teste documentados, 45 executados manualmente, 9 defeitos registrados e 62 testes automatizados. Os relatórios do Zephyr Essential apresentam dois recortes: o histórico completo das execuções e o resultado mais recente de cada caso executado.
 
 ### Histórico de execuções
 
@@ -145,7 +145,7 @@ As falhas históricas fazem parte do processo de identificação de defeitos e v
 | Últimas execuções com falha | 0 |
 | Taxa de sucesso nas últimas execuções | 100% |
 
-**Observação:** os 100% representam somente os 16 casos executados. Os cinco casos de abertura de chamados permanecem pendentes e não foram considerados aprovados.
+**Observação:** os 100% representam somente os 16 casos executados naquele recorte dos relatórios. No total atual do projeto, são 48 casos documentados e 45 executados manualmente.
 
 ## 8. Rastreabilidade
 
@@ -153,12 +153,12 @@ A rastreabilidade foi organizada para relacionar os casos de teste aos itens cor
 
 **Resultado da revisão:**
 
-- 21 casos de teste documentados.
-- 21 casos com vínculo de cobertura.
+- 48 casos de teste documentados.
+- Casos com vínculo de cobertura registrados no relatório.
 - Nenhum caso sem cobertura no relatório.
 - Histórico de execução e reteste preservado.
 
-A cobertura documental foi de **100% dos casos cadastrados**, sem representar necessariamente cobertura integral de todas as funcionalidades da aplicação.
+A cobertura documental registrada no relatório não representa necessariamente cobertura integral de todas as funcionalidades da aplicação.
 
 Entre os principais vínculos estão:
 
@@ -188,23 +188,20 @@ Durante o desenvolvimento, a suíte foi ampliada para cobrir comportamentos como
 
 A execução automatizada reportada durante o desenvolvimento apresentou **62 testes aprovados, sem falhas**.
 
-A suíte foi desenvolvida com auxílio de IA e será objeto de revisão e aprofundamento prático, incluindo compreensão e manutenção dos testes.
+A suíte foi desenvolvida com auxílio de IA.
 
 A automação complementa os testes manuais, mas não substitui a documentação das execuções realizadas no Zephyr.
 
 ## 10. Documentação e evidências
 
-O repositório será organizado nas seguintes áreas:
+O repositório está organizado nas seguintes áreas:
 
 ```text
 resolva-qa-portfolio/
-├── README.md
-├── documentacao/
 ├── casos-de-teste/
 ├── defeitos/
-├── evidencias/
 ├── relatorios/
-└── automacao/
+└── README.md
 ```
 
 ### Relatórios produzidos
@@ -213,7 +210,7 @@ resolva-qa-portfolio/
 - **Relatório histórico de execuções:** demonstra sucessos e falhas registrados durante os testes.
 - **Relatório final de execuções:** apresenta a situação dos casos após as correções e os retestes.
 
-Os arquivos serão disponibilizados no repositório após revisão e anonimização das informações pessoais.
+Os relatórios, os cenários BDD e os registros de defeitos estão publicados neste repositório, nas pastas `relatorios/`, `casos-de-teste/` e `defeitos/`. A suíte de automação, com 62 testes, está documentada na seção 9 deste README.
 
 ## 11. Aprendizados e competências desenvolvidas
 
@@ -233,11 +230,6 @@ A realização deste projeto proporcionou experiência prática em:
 
 ## 12. Próximos passos
 
-- Publicar os relatórios anonimizados.
-- Organizar evidências de execução e defeitos.
-- Disponibilizar os cenários BDD documentados.
-- Revisar e publicar a automação existente.
-- Desenvolver maior autonomia na escrita de testes automatizados.
 - Avaliar a execução dos casos de abertura de chamados quando a funcionalidade estiver disponível para testes.
 
 ---
