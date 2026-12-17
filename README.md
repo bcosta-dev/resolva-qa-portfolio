@@ -45,7 +45,7 @@ O objetivo é apresentar não apenas os resultados, mas também o processo utili
 
 ### 4.1. Testes funcionais — Login
 
-Foram documentados e executados 11 casos de teste relacionados ao formulário de login.
+Entre os 48 casos de teste documentados do projeto, 11 são relacionados ao formulário de login e estão detalhados na tabela abaixo:
 
 | ID | Cenário |
 |---|---|
@@ -65,7 +65,7 @@ Os testes contemplaram validações de campos, mensagens de erro, atributos de a
 
 ### 4.2. Testes não funcionais — Responsividade
 
-Foram executados cinco casos para verificar o comportamento visual da tela de login em diferentes resoluções.
+Entre os casos de teste do projeto, cinco verificam o comportamento visual da tela de login em diferentes resoluções e estão detalhados na tabela abaixo:
 
 | ID | Resolução | Dispositivo simulado |
 |---|---|---|
@@ -79,7 +79,7 @@ Durante a validação, foram identificados problemas de layout que motivaram aju
 
 ### 4.3. Abertura de chamados
 
-Também foram documentados cinco casos relacionados à abertura de chamados, contemplando dados obrigatórios, categorias e autenticação.
+Entre os casos de teste do projeto, cinco são relacionados à abertura de chamados e estão detalhados na tabela abaixo, contemplando dados obrigatórios, categorias e autenticação.
 
 Esses casos fazem parte dos 48 casos documentados do projeto, dos quais 45 foram executados manualmente.
 
@@ -123,29 +123,19 @@ Esse processo permitiu preservar evidências da falha original e do reteste bem-
 
 ## 7. Resultados das execuções
 
-No total, o projeto reúne 48 casos de teste documentados, 45 executados manualmente, 9 defeitos registrados e 62 testes automatizados. Os relatórios do Zephyr Essential apresentam dois recortes: o histórico completo das execuções e o resultado mais recente de cada caso executado.
+Os resultados atuais do projeto, registrados no Jira e no Zephyr Essential, são:
 
-### Histórico de execuções
-
-| Indicador | Resultado |
-|---|---:|
-| Execuções registradas | 21 |
-| Execuções com sucesso | 17 |
-| Execuções com falha | 4 |
-| Taxa histórica de sucesso | 80,95% |
-
-As falhas históricas fazem parte do processo de identificação de defeitos e validação das correções.
-
-### Situação após os retestes
+### Resultados atuais
 
 | Indicador | Resultado |
 |---|---:|
-| Casos com execução registrada | 16 |
-| Últimas execuções com sucesso | 16 |
-| Últimas execuções com falha | 0 |
-| Taxa de sucesso nas últimas execuções | 100% |
+| Casos de teste documentados | 48 |
+| Casos executados manualmente | 45 |
+| Defeitos registrados | 9 |
+| Testes automatizados | 62 |
 
-**Observação:** os 100% representam somente os 16 casos executados naquele recorte dos relatórios. No total atual do projeto, são 48 casos documentados e 45 executados manualmente.
+Os defeitos registrados fazem parte do processo de identificação de problemas e validação das correções.
+
 
 ## 8. Rastreabilidade
 
@@ -170,7 +160,7 @@ Entre os principais vínculos estão:
 | RES-6 | Validação de pontos consecutivos no e-mail |
 | RES-7 | Correção de mensagens de erro do e-mail |
 | RES-8 | Correção de mensagens de erro da senha |
-| RES-9 | 11 casos funcionais do formulário de login |
+| RES-9 | Casos funcionais do formulário de login (recorte detalhado na seção 4.1) |
 
 ## 9. Automação e regressão
 
